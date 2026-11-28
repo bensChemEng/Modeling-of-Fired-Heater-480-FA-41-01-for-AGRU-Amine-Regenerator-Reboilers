@@ -18,15 +18,15 @@ Le modèle résout les bilans de matière et d'énergie des zones radiante et co
 
 - [Aperçu](#aperçu)
 - [Description du modèle](#description-du-modèle)
-  - [1 - Zone de rayonnement](#zone-de-rayonnement)
-  - [2 - Zone de convection](#zone-de-convection)
-  - [3 - Combustion et espèces des fumées](#combustion-et-espèces-des-fumées)
+  - [1 - Zone Radiante](#zone-radiante)
+  - [2 - Zone Convective](#zone-convective)
+  - [3 - Combustion et espèces dans les fumées](#Combustion-et-espèces-dans-les-fumées)
 - [Validation](#validation)
-  - [1 - Températures : modèle vs. données d'installation (DCS)](#températures--modèle-vs-données-dinstallation-dcs)
-  - [2 - Composition des fumées : modèle vs. analyseur portable de fumées AMETEK Land Lancom 4](#composition-des-fumées--modèle-vs-analyseur-portable-de-fumées-ametek-land-lancom-4)
+  - [1 - Températures : modèle vs données de l'installation (SNCC)](#températures--modèle-vs-données-dinstallation-sncc)
+  - [2 - Composition des fumées : modèle vs analyseur portable de fumées AMETEK Land Lancom 4](#composition-des-fumées--modèle-vs-analyseur-portable-de-fumées-ametek-land-lancom-4)
 - [Outils](#outils)
 - [Compétences](#compétences)
-- [Notes](#notes)
+- [Remarques](#remarques)
 
 
 ## Description du modèle
