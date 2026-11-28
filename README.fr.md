@@ -23,7 +23,7 @@ Le modèle résout les bilans de matière et d'énergie des zones radiante et co
   - [3 - Combustion et espèces dans les fumées](#Combustion-et-espèces-dans-les-fumées)
 - [Validation](#validation)
   - [1 - Températures : modèle vs données de l'installation (SNCC))](#températures--modèle-vs-données-dinstallation-sncc)
-  - [2 - Composition des fumées : modèle vs analyseur portable de fumées AMETEK Land Lancom 4](temp%C3%A9ratures--mod%C3%A8le-vs-donn%C3%A9es-de-linstallation-sncc)
+  - [2 - Composition des fumées : modèle vs analyseur portable de fumées AMETEK Land Lancom 4](températures--modèle-vs-données-de-linstallation-sncc)
 - [Outils](#outils)
 - [Compétences](#compétences)
 - [Remarques](#remarques)
