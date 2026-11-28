@@ -24,7 +24,6 @@ The model solves the mass and energy balances of the radiant and convective sect
 - [Validation](#-validation)
   - [1 - Temperatures: Model vs. Plant Data (DCS)](#temperatures-model-vs-plant-data-dcs)
   - [2 - Flue Gas Composition: Model vs. AMETEK Land Lancom 4 Portable Flue Gas Analyzer](#flue-gas-composition-model-vs-ametek-land-lancom-4-portable-flue-gas-analyzer)
-- [Results](#results)
 - [Tools](#tools)
 - [Skills](#skills)
 - [Notes](#notes)
