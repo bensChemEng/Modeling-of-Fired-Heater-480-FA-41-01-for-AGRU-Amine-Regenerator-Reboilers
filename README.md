@@ -14,6 +14,21 @@ The model solves the mass and energy balances of the radiant and convective sect
   <em>Figure 1: Schematic view of the fired heater (not to scale).</em>
 </p>
 
+## Contents
+
+- [Overview](#overview)
+- [Model Description](#model-description)
+  - [1 - Radiant Section](#radiant-section)
+  - [2 - Convective Section](#convective-section)
+  - [3 - Combustion and Flue Gas Species](#combustion-and-flue-gas-species)
+- [Validation](#-validation)
+  - [1 - Temperatures: Model vs. Plant Data (DCS)](#Temperatures:-Model-vs.-Plant-Data-(DCS))
+  - [2 - Flue Gas Composition: Model vs. AMETEK Land Lancom 4 Portable Flue Gas Analyzer](#Flue-Gas-Composition:-Model-vs.-AMETEK-Land-Lancom-4-Portable-Flue-Gas-Analyzer)
+- [Results](#results)
+- [Tools](#tools)
+- [Skills](#skills)
+- [Notes](#notes)
+
 
 ## Model Description
 
