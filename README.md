@@ -47,11 +47,11 @@ The model solves the mass and energy balances of the radiant and convective sect
 ## Validation
 
 ### Temperatures: Model vs. Plant Data (DCS)
-| Parameter | Model (°C) | Plant data (°C) | Deviation (%) |
-|---|---|---|---|
-| Oil Outlet Temperature, Convective Section Exit | 140.80 | 141.0 | 99.86% |
-| Oil Outlet Temperature, Radiant Section Exit| 142.35 | 142.67 | 99.77% |
-| Flue Gases Bridge Wall Temperature, Radiant Section Exit | 463.23 | - | - |
+| Parameter | Model (°C) | Plant data (°C) | Ratio (percentage) | Deviation (%) |
+|---|---:|---:|---:|---:|
+| Oil Outlet Temperature, Convective Section Exit | 140.80 | 141.0 | 99.86% | 0.14 |
+| Oil Outlet Temperature, Radiant Section Exit | 142.35 | 142.67 | 99.77% | 0.23 |
+| Flue Gases Bridge Wall Temperature, Radiant Section Exit | 463.23 | - | - | - |
 
 <p align="center">
   <img src="Images/figure3_profile_across_firebox.png" alt="Temperature Profile Across Firebox (Radiant Section)" width="900">
