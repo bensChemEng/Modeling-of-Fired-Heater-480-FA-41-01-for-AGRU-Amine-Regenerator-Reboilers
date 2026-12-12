@@ -47,7 +47,7 @@ The model solves the mass and energy balances of the radiant and convective sect
 ## Validation
 
 ### Temperatures: Model vs. Plant Data (DCS)
-| Parameter | Model (°C) | Plant data (°C) | Ratio (percentage) | Deviation (%) |
+| Parameter | Model (°C) | Plant data (°C) | Ratio (%) | Deviation (%) |
 |---|---:|---:|---:|---:|
 | Oil Outlet Temperature, Convective Section Exit | 140.80 | 141.0 | 99.86% | 0.14 |
 | Oil Outlet Temperature, Radiant Section Exit | 142.35 | 142.67 | 99.77% | 0.23 |
