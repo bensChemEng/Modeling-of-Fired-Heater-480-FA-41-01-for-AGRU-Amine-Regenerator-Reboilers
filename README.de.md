@@ -47,7 +47,7 @@ Das Modell löst die Massen- und Energiebilanzen der Strahlungs- und der Konvekt
 ## Validierung
 
 ### Temperaturen: Modell vs. Anlagendaten (DCS)
-| Parameter | Modell (°C) | Anlagendaten (°C) | Verhältnis (%) | Abweichung (%) |
+| Parameter | Modell (°C) | Anlagendaten (°C) | Verhältnis | Abweichung (%) |
 |---|---|---|---|---|
 | Öl-Austrittstemperatur, Austritt Konvektionszone | 140,80 | 141,0 | 99,86 % | 0.14 |
 | Öl-Austrittstemperatur, Austritt Strahlungszone | 142,35 | 142,67 | 99,77 % | 0.23 |
@@ -75,7 +75,7 @@ Das Modell löst die Massen- und Energiebilanzen der Strahlungs- und der Konvekt
 </p>
 
 **Stickoxide**
-| Komponente | Modell (mg/Nm³) | Analysegerät (mg/Nm³) | Verhältnis (%) | Abweichung (%) |
+| Komponente | Modell (mg/Nm³) | Analysegerät (mg/Nm³) | Verhältnis | Abweichung (%) |
 |---|---|---|---|---|
 | NO | 16,2981 | 16,3040 | 99,964 % | 0.036 |
 | NO₂ | 0,1301 | 0,1310 | 99,313 % | 0.687 |
