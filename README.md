@@ -76,11 +76,11 @@ The model solves the mass and energy balances of the radiant and convective sect
 </p>
 
 **Nitrogen oxides**
-| Species | Model (mg/Nm³) | Analyzer (mg/Nm³) | Ratio |
-|---|---|---|---|
-| NO | 16.2981 |  16.3040 | 99.964%|
-| NO₂ | 0.1301 | 0.1310 | 99.313%|
-| Total NOx | 16.4283 | 16.4350 | 99.96%|
+| Species | Model (mg/Nm³) | Analyzer (mg/Nm³) | Ratio | Deviation (%) |
+|---|---:|---:|---:|---:|
+| NO | 16.2981 | 16.3040 | 99.964% | 0.036 |
+| NO₂ | 0.1301 | 0.1310 | 99.313% | 0.687 |
+| Total NOx | 16.4283 | 16.4350 | 99.96% | 0.040 |
 
 <p align="center">
   <img src="Images/figure4_NOx_yield_kinetics.png" alt="Yield-based NOx Solved kinetics ODEs" width="900">
