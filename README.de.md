@@ -62,11 +62,11 @@ Das Modell löst die Massen- und Energiebilanzen der Strahlungs- und der Konvekt
 ### Rauchgaszusammensetzung: Modell vs. tragbares Rauchgasanalysegerät AMETEK Land Lancom 4
 
 **Hauptkomponenten und unverbrannte Produkte**
-| Komponente | Modell (Mol-%) | Analysegerät (Mol-%) | Modell (mg/Nm³) | Analysegerät (mg/Nm³) |
-|---|---|---|---|---|
-| CO₂ | 12,2617 | 12,4600 | 240.759,29 | 244.652,87 |
-| CO | 0,0021 | 0,0021 | 25,67 | 25,62 |
-| C<sub>x</sub>H<sub>y</sub> | 0,0457 | 0,0433 | 326,91 | 309,09 |
+| Komponente | Modell (Mol-%) | Analysegerät (Mol-%) | Modell (mg/Nm³) | Analysegerät (mg/Nm³) | Abweichung (%) |
+|---|---|---|---|---|---|
+| CO₂ | 12,2617 | 12,4600 | 240.759,29 | 244.652,87 | 1.519 |
+| CO | 0,0021 | 0,0021 | 25,67 | 25,62 | 0.195 |
+| C<sub>x</sub>H<sub>y</sub> | 0,0457 | 0,0433 | 326,91 | 309,09 | 5.765 |
 
 <p align="center">
   <img src="Images/figure2_methane_kinetics_height.png" alt="Gelöstes DGL-System des Westbrook-Dryer-Mechanismus der Methanverbrennung" width="900">
@@ -75,11 +75,11 @@ Das Modell löst die Massen- und Energiebilanzen der Strahlungs- und der Konvekt
 </p>
 
 **Stickoxide**
-| Komponente | Modell (mg/Nm³) | Analysegerät (mg/Nm³) | Verhältnis |
-|---|---|---|---|
-| NO | 16,2981 | 16,3040 | 99,964 % |
-| NO₂ | 0,1301 | 0,1310 | 99,313 % |
-| Gesamt-NOx | 16,4283 | 16,4350 | 99,96 % |
+| Komponente | Modell (mg/Nm³) | Analysegerät (mg/Nm³) | Verhältnis (%) | Abweichung (%) |
+|---|---|---|---|---|
+| NO | 16,2981 | 16,3040 | 99,964 % | 0.036 |
+| NO₂ | 0,1301 | 0,1310 | 99,313 % | 0.687 |
+| Gesamt-NOx | 16,4283 | 16,4350 | 99,96 % | 0.040 |
 
 <p align="center">
   <img src="Images/figure4_NOx_yield_kinetics.png" alt="Gelöste Kinetik-DGL der ausbeutebasierten NOx-Bildung" width="900">
