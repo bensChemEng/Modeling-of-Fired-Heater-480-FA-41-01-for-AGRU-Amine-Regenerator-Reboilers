@@ -47,11 +47,11 @@ Le modèle résout les bilans de matière et d'énergie des zones radiante et co
 ## Validation
 
 ### Températures : modèle vs données de l'installation (SNCC)
-| Paramètre | Modèle (°C) | Données de l'installation (°C) | Écart (%) |
-|---|---|---|---|
-| Température de sortie de l'huile, sortie de la zone convective | 140,80 | 141,0 | 99,86 % |
-| Température de sortie de l'huile, sortie de la zone radiante | 142,35 | 142,67 | 99,77 % |
-| Température des fumées à l'autel (bridge wall), sortie de la zone radiante | 463,23 | - | - |
+| Paramètre | Modèle (°C) | Données de l'installation (°C) | Rapport | Écart (%) |
+|---|---|---|---|---|
+| Température de sortie de l'huile, sortie de la zone convective | 140,80 | 141,0 | 99,86 % | 0.14 |
+| Température de sortie de l'huile, sortie de la zone radiante | 142,35 | 142,67 | 99,77 % | 0.23 |
+| Température des fumées à l'autel (bridge wall), sortie de la zone radiante | 463,23 | - | - | - |
 
 <p align="center">
   <img src="Images/figure3_profile_across_firebox.png" alt="Profil de température à travers le foyer (zone radiante)" width="900">
@@ -62,11 +62,11 @@ Le modèle résout les bilans de matière et d'énergie des zones radiante et co
 ### Composition des fumées : modèle vs analyseur portable de fumées AMETEK Land Lancom 4
 
 **Espèces majoritaires et produits imbrûlés**
-| Espèce | Modèle (% mol) | Analyseur (% mol) | Modèle (mg/Nm³) | Analyseur (mg/Nm³) |
-|---|---|---|---|---|
-| CO₂ | 12,2617 | 12,4600 | 240 759,29 | 244 652,87 |
-| CO | 0,0021 | 0,0021 | 25,67 | 25,62 |
-| C<sub>x</sub>H<sub>y</sub> | 0,0457 | 0,0433 | 326,91 | 309,09 |
+| Espèce | Modèle (% mol) | Analyseur (% mol) | Modèle (mg/Nm³) | Analyseur (mg/Nm³) | Écart (%) |
+|---|---|---|---|---|---|
+| CO₂ | 12,2617 | 12,4600 | 240 759,29 | 244 652,87 | 1.519 |
+| CO | 0,0021 | 0,0021 | 25,67 | 25,62 | 0.195 |
+| C<sub>x</sub>H<sub>y</sub> | 0,0457 | 0,0433 | 326,91 | 309,09 | 5.765 |
 
 <p align="center">
   <img src="Images/figure2_methane_kinetics_height.png" alt="EDO résolues du mécanisme de combustion du méthane de Westbrook-Dryer" width="900">
@@ -75,11 +75,11 @@ Le modèle résout les bilans de matière et d'énergie des zones radiante et co
 </p>
 
 **Oxydes d'azote**
-| Espèce | Modèle (mg/Nm³) | Analyseur (mg/Nm³) | Rapport |
-|---|---|---|---|
-| NO | 16,2981 | 16,3040 | 99,964 % |
-| NO₂ | 0,1301 | 0,1310 | 99,313 % |
-| NOx totaux | 16,4283 | 16,4350 | 99,96 % |
+| Espèce | Modèle (mg/Nm³) | Analyseur (mg/Nm³) | Rapport | Écart (%) |
+|---|---|---|---|---|
+| NO | 16,2981 | 16,3040 | 99,964 % | 0.036 |
+| NO₂ | 0,1301 | 0,1310 | 99,313 % | 0.687 |
+| NOx totaux | 16,4283 | 16,4350 | 99,96 % | 0.040 |
 
 <p align="center">
   <img src="Images/figure4_NOx_yield_kinetics.png" alt="EDO résolues de la cinétique des NOx à base de rendements" width="900">
