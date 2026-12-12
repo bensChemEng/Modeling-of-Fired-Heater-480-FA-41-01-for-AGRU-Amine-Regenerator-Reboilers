@@ -47,11 +47,11 @@ Das Modell löst die Massen- und Energiebilanzen der Strahlungs- und der Konvekt
 ## Validierung
 
 ### Temperaturen: Modell vs. Anlagendaten (DCS)
-| Parameter | Modell (°C) | Anlagendaten (°C) | Abweichung (%) |
-|---|---|---|---|
-| Öl-Austrittstemperatur, Austritt Konvektionszone | 140,80 | 141,0 | 99,86 % |
-| Öl-Austrittstemperatur, Austritt Strahlungszone | 142,35 | 142,67 | 99,77 % |
-| Rauchgastemperatur an der Feuerbrücke, Austritt Strahlungszone | 463,23 | - | - |
+| Parameter | Modell (°C) | Anlagendaten (°C) | Verhältnis (%) | Abweichung (%) |
+|---|---|---|---|---|
+| Öl-Austrittstemperatur, Austritt Konvektionszone | 140,80 | 141,0 | 99,86 % | 0.14 |
+| Öl-Austrittstemperatur, Austritt Strahlungszone | 142,35 | 142,67 | 99,77 % | 0.23 |
+| Rauchgastemperatur an der Feuerbrücke, Austritt Strahlungszone | 463,23 | - | - | - |
 
 <p align="center">
   <img src="Images/figure3_profile_across_firebox.png" alt="Temperaturprofil über den Feuerraum (Strahlungszone)" width="900">
